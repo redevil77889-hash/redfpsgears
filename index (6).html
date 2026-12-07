@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REDEVIL.GEAR – FPS gear I play with</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0e0f;--panel:#171718;--line:#2c2a2b;--ink:#f4efef;--mut:#a09a9a;--gold:#e63946}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:#0e0e0fee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font:700 26px "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.logo i{color:var(--gold);font-style:normal}
+nav{display:flex;gap:24px;font-size:14px;color:var(--mut)}
+nav a:hover{color:var(--ink)}
+.hero{padding:88px 24px 40px;background:radial-gradient(ellipse at 0% 0%,#3a0f14,transparent 55%)}
+.eyebrow{color:var(--gold);letter-spacing:.18em;font-weight:600;text-transform:uppercase;font-size:12px;margin-bottom:16px}
+h1{font:700 clamp(48px,9vw,96px)/.95 "Barlow Condensed",sans-serif;margin-bottom:20px}
+.lead{color:var(--mut);font-size:18px;max-width:560px;margin-bottom:28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;font-weight:600;font-size:15px;border-radius:8px;border:1px solid var(--line)}
+.btn.g{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn:hover{filter:brightness(1.12)}
+.specs{display:flex;flex-wrap:wrap;gap:8px 20px;margin:36px 0 0;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.specs b{color:var(--ink);font-weight:500}
+section{padding:56px 0 0}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:4px}
+h2{font:700 40px/1 "Barlow Condensed",sans-serif}
+.num{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.1em}
+.sub{color:var(--mut);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:#6a3a3f}
+.pic{aspect-ratio:3/2;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#3a1c20,#1a1112 70%);color:var(--gold)}
+.pic svg{width:78%;height:auto;max-height:86%}
+.pic img{width:100%;height:100%;object-fit:contain;background:#fff;padding:10px}
+.body{padding:18px;display:flex;flex-direction:column;flex:1}
+.kind{color:var(--gold);letter-spacing:.14em;font-weight:600;text-transform:uppercase;font-size:11px}
+h3{font:700 24px/1.15 "Barlow Condensed",sans-serif;margin:4px 0 6px}
+.body p{color:var(--mut);font-size:14px;flex:1;margin-bottom:16px}
+.buy{display:block;text-align:center;background:var(--gold);color:#fff;font-weight:600;font-size:14px;padding:11px;border-radius:8px}
+.buy:hover{filter:brightness(1.1)}
+.note{font-size:13px;color:var(--mut);padding:11px;text-align:center;border:1px dashed var(--line);border-radius:8px}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mut);font-size:13px}
+footer a{color:var(--gold)}
+@media(max-width:560px){nav{gap:14px}.logo{font-size:22px}.hero{padding-top:56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">Redevil<i>.</i>Gear</a>
+  <nav><a href="#pc">PC</a><a href="#peripherals">Peripherals</a><a href="#audio">Audio</a><a href="#mobile">Mobile</a></nav>
+</div></header>
+
+<div class="hero wrap" id="top">
+  <div class="eyebrow">FPS setup · Arma Reforger</div>
+  <h1>The FPS gear<br>behind the videos</h1>
+  <p class="lead">That's every part of the setup I use to play FPS games like Arma Reforger, with a direct link to Amazon. I get a small commission if you buy through them, at no extra cost to you, and it helps me a lot. Thank you!</p>
+  <div class="btns"><a class="btn g" id="yt" target="_blank" rel="noopener">Watch on YouTube</a><a class="btn" href="#pc">See the gear</a></div>
+  <div class="specs"><span><b>Ryzen 5 9600X</b></span><span><b>RTX 5060 Ti</b></span><span><b>16 GB</b> RAM</span><span><b>Windows 11</b> Pro</span></div>
+</div>
+
+<main class="wrap" id="app"></main>
+
+<footer><div class="wrap">
+  As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Prices and stock are shown on Amazon. · <a id="yt2" target="_blank" rel="noopener"></a>
+</div></footer>
+
+<script>
+/* ===== EDIT ME =====
+   tag:  your Amazon Associates ID, e.g. "redevil-20"
+   asin: product ASIN (10 characters after /dp/). Blank = opens an Amazon search.
+   img:  optional photo URL. If set and it loads, it replaces the drawing.
+         (Use images you have the right to use, e.g. your own photos or Amazon SiteStripe image links.) */
+const CONFIG={tag:"redevilgear-20",domain:"amazon.com",youtube:"https://youtube.com/@redevilx10"};
+
+const S=(b)=>`<svg viewBox="0 0 240 160" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${b}</svg>`;
+const keys=(()=>{let o="";for(let r=0;r<4;r++)for(let c=0;c<(r==3?0:12);c++)o+=`<rect x="${38+c*14.5}" y="${54+r*15}" width="11" height="11" rx="2"/>`;return o+`<rect x="62" y="99" width="100" height="11" rx="2"/><rect x="168" y="99" width="11" height="11" rx="2"/>`})();
+const ART={
+ pc:S(`<rect x="82" y="16" width="76" height="128" rx="8"/><circle cx="120" cy="58" r="20"/><circle cx="120" cy="58" r="7"/><path d="M98 96h44M98 108h44"/><circle cx="120" cy="128" r="4"/>`),
+ cpu:S(`<rect x="72" y="32" width="96" height="96" rx="10"/><rect x="92" y="52" width="56" height="56" rx="6"/><path d="M92 20v12M108 20v12M124 20v12M140 20v12M92 128v12M108 128v12M124 128v12M140 128v12M60 52h12M60 68h12M60 84h12M60 100h12M168 52h12M168 68h12M168 84h12M168 100h12"/><path d="M106 80h28"/>`),
+ gpu:S(`<rect x="28" y="46" width="184" height="62" rx="8"/><circle cx="84" cy="77" r="22"/><circle cx="84" cy="77" r="7"/><circle cx="156" cy="77" r="22"/><circle cx="156" cy="77" r="7"/><path d="M52 108v14h76v-14M28 46v-10"/>`),
+ monitor:S(`<rect x="28" y="20" width="184" height="104" rx="8"/><rect x="38" y="30" width="164" height="84" rx="3"/><path d="M120 124v18M92 144h56"/><path d="M60 100l24-26 20 18 22-30 34 38"/>`),
+ mouse:S(`<rect x="88" y="22" width="64" height="116" rx="32"/><path d="M120 22v50M88 72h64"/><rect x="115" y="36" width="10" height="18" rx="5"/>`),
+ keyboard:S(`<rect x="22" y="38" width="196" height="84" rx="10"/>${keys.replace(/<rect/g,'<rect stroke-width="2"')}`),
+ headset:S(`<path d="M62 92V84a58 58 0 0 1 116 0v8"/><rect x="48" y="88" width="28" height="48" rx="12"/><rect x="164" y="88" width="28" height="48" rx="12"/><path d="M62 136q0 12 22 12h18"/><circle cx="108" cy="148" r="4"/>`),
+ speaker:S(`<rect x="80" y="14" width="80" height="132" rx="12"/><circle cx="120" cy="50" r="12"/><circle cx="120" cy="104" r="26"/><circle cx="120" cy="104" r="10"/>`),
+ tablet:S(`<rect x="24" y="32" width="192" height="104" rx="14"/><rect x="38" y="44" width="164" height="80" rx="4"/><circle cx="31" cy="84" r="2"/><path d="M72 92h24M84 80v24"/><circle cx="160" cy="84" r="6"/><circle cx="178" cy="98" r="6"/>`)
+};
+const SECTIONS=[
+ {id:"pc",title:"PC",sub:"The machine behind every frame.",items:[
+  {kind:"System",name:"MSI desktop MS-7E56",art:"pc",q:"MSI gaming desktop MS-7E56",txt:"Windows 11 Pro, 64-bit · 16 GB RAM"},
+  {kind:"Processor",name:"AMD Ryzen 5 9600X",art:"cpu",q:"AMD Ryzen 5 9600X",txt:"6 cores, 12 threads. Zen 5 desktop CPU."},
+  {kind:"Graphics",name:"NVIDIA RTX 5060 Ti",art:"gpu",q:"NVIDIA GeForce RTX 5060 Ti",txt:"Blackwell GPU for gaming and OBS recording."}]},
+ {id:"peripherals",title:"Peripherals",sub:"What I aim and type with.",items:[
+  {kind:"Mouse",name:"Logitech G304",art:"mouse",q:"Logitech G304 Lightspeed",txt:"Lightspeed wireless. HERO sensor, up to 12,000 DPI."},
+  {kind:"Keyboard",name:"Keychron Q3 Ultra",art:"keyboard",q:"Keychron Q3 Ultra Wireless",asin:"B0G4C61BYR",txt:"TKL mechanical, hot-swappable. 8 KHz polling, 2.4G, Bluetooth 5.3 or wired."}]},
+ {id:"audio",title:"Audio",sub:"How I hear footsteps and talk to the squad.",items:[
+  {kind:"Headset",name:"HyperX Cloud Orbit S",art:"headset",q:"HyperX Cloud Orbit S",asin:"B07WD66FL5",txt:"Planar magnetic drivers with head tracking for 3D positional audio."}]},
+ {id:"mobile",title:"Mobile",sub:"For mobile gaming.",items:[
+  {kind:"Tablet",name:"RedMagic Astra",art:"tablet",q:"REDMAGIC Astra Gaming Tablet",txt:"Gaming tablet."}]}
+];
+const base="https://www."+CONFIG.domain,hasTag=!/^YOUR/i.test(CONFIG.tag),t=encodeURIComponent(CONFIG.tag);
+const link=i=>i.asin?`${base}/dp/${i.asin}${hasTag?"?tag="+t:""}`:`${base}/s?k=${encodeURIComponent(i.q)}${hasTag?"&tag="+t:""}`;
+const esc=s=>s.replace(/"/g,"&quot;");
+document.getElementById("app").innerHTML=SECTIONS.map((s,n)=>`
+<section id="${s.id}"><div class="head"><h2>${s.title}</h2><span class="num">0${n+1}</span></div><p class="sub">${s.sub}</p>
+<div class="grid">${s.items.map(i=>`<div class="card"><div class="pic" data-art="${i.art}" ${i.img?`data-img="${esc(i.img)}"`:""}>${ART[i.art]}</div>
+<div class="body"><div class="kind">${i.kind}</div><h3>${i.name}</h3><p>${i.txt}</p>
+${i.nobuy?'<div class="note">My own build</div>':`<a class="buy" href="${link(i)}" target="_blank" rel="noopener sponsored">Buy on Amazon</a>`}</div></div>`).join("")}</div></section>`).join("");
+document.querySelectorAll(".pic[data-img]").forEach(p=>{const im=new Image();im.alt="";im.onload=()=>{p.innerHTML="";p.appendChild(im)};im.src=p.dataset.img});
+document.getElementById("yt").href=document.getElementById("yt2").href=CONFIG.youtube;
+document.getElementById("yt2").textContent=CONFIG.youtube.replace("https://","");
+</script>
+</body>
+</html>
